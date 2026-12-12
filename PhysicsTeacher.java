@@ -10,6 +10,8 @@ package com.java.standard.edition.abstraction;
 //CherryTest-2
 //Main feature 
 //Second Main feature 
+//New feature added by SDE-III
+//New Feature added by SDE-II
 public class PhysicsTeacher extends Teacher {
 
 	@Override
@@ -28,4 +30,3 @@ public class PhysicsTeacher extends Teacher {
 }
 //This is the main feature added by SDE-3
 //This is git merge demo
-//This is feature added by hemanthdev
