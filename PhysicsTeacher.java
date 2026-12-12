@@ -4,7 +4,8 @@ package com.java.standard.edition.abstraction;
 //This is master feature3
 //mixed reset demo
 //soft reset demo
-//git cherry-pick Demo
+//git cherry-pick Demo-One
+//git cherry-pick Demo-Two
 public class PhysicsTeacher extends Teacher {
 
 	@Override
