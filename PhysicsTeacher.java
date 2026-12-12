@@ -21,4 +21,3 @@ public class PhysicsTeacher extends Teacher {
 //This is the main feature added by SDE-3
 //This is git merge demo
 //This is feature added by hemanthdev
-//This is git revert demo
