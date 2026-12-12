@@ -82,4 +82,184 @@
 
 15]How to commit the files ?
 
-    ->
+    ->$ git commit -m "Java&Git"
+
+
+16]How to add the remote origin ?
+
+    ->$ git remote add origin https://github.com/hemanthkonakalla02/GitTest.git
+
+17]How to view remote URL ?
+
+    ->$ git remote -v
+
+
+18]Push the files to github ?
+
+    ->$ git push -u origin master
+
+
+19]Git cloning ?
+
+    ->$ git clone https://github.com/Fayaz-FLM/TestingProject
+
+
+20]How to get the changes from github to local ?
+
+    ->$ git pull
+
+
+21]How to create a new branch ?
+
+    ->$ git branch hemanthdev
+
+
+22]How to view all the branches ?
+
+    ->$ git branch -a
+
+
+23]How to switch between branches ?
+
+    ->$ git checkout hemanthdev / $ git switch master
+
+
+24]How to create a new branch and checkout at the same time ?
+
+    ->$ git checkout -b testingbranch
+
+
+25]Push the created branch to github ?
+
+    ->$ git push origin hemanthdev
+
+
+26]What is git stash ?
+
+    ->$ git stash
+    ->git stash temporarily saves the uncommited changes and clears the working directory.
+
+
+27]How to get back the stashed changes ?
+
+    ->$ git stash pop
+
+
+28]How to view the list of stashed files ?
+
+    ->$ git stash list
+
+
+29]What is git fetch ?
+
+    ->$ git fetch -a
+    ->Downloads latest commits and branches from remote repository to local machine
+
+
+30]Explain What is git merge ?
+
+    ->git merge creates a merge commit
+    ->It preserves the commit structure.
+
+    ->$ git merge hemanthdev
+
+
+31]Explain What is git rebase ?
+
+    ->$ git rebase master
+
+    ->git rebase rewrites history
+    ->git rebase makes the linear history
+    ->git rebase replay commits on another branch
+    ->We perform git rebase in child branch
+
+
+32]Explain What is git revert ?
+
+    ->$ git revert b916ff1
+
+    ->git revert is used to undo the changes made at specific commit by preseving the commit history.
+
+
+33]Explain What is git reset ?
+
+    ->git reset is used to move the head pointer to the specific commitId and the commit history will be deleted
+
+    ->In git reset thier are 3 types:-
+        1)git reset commitId (mixed): commit history will be deleted but the changes will be in working directory
+            Example: $ git reset 1ca52ab
+
+        2)git reset --soft commitId : commit history will be deleted and the changes will be in staged area
+            Example: $ git reset --soft bf023af
+
+        3)git reset --hard commitId : commit history will be deleted and the changes also get deleted.
+            Example: $ git reset --hard c62cd71
+
+
+34]Explain What is git cherry-pick ?
+
+    ->git cherry-pick is used to select and apply specific commits from one branch to another branch
+        Example:
+        $ git cherry-pick 33bf181 -n (File will be in staged area)
+        $ git cherry-pick 2eb2a9c -e (We can change the Commit message)
+
+35]Deleting the local branch ?
+
+    ->$ git branch -D testingbranch (force deletion)
+    ->$ git branch -d testerbranch  (safe deletion)
+
+
+36]Deleting the branch in github ?
+
+    ->$ git push origin --delete OperationsBranch
+
+
+
+37]How to view the git commit history for one specific branch or all the branches ?
+
+    ->$ git log --oneline 
+    ->$ git log --oneline --all
+
+
+38]history of all actions even deleted ?
+
+    ->$ git reflog
+
+
+39]What are Merge Conflicts ?
+
+    ->When 2 branches modify same lines of code,git cannot auto-merge and ask the developer to resolve manually 
+
+
+40]Steps to solve the merge conflicts ?
+
+    ->One the merge conflicts has occured
+    ->I will open the file
+    ->decide the final correct version
+    ->Remove the conflict markers
+    ->Save and commit the changes
+
+
+41]Explain git ignore ?
+
+    ->It specifies files/folders that git should ignore
+
+
+42]Explain git fork ?
+
+    ->forking creates the copy of another user repo into our github account
+
+    ->after sucessfully forking the project
+    ->i will clone the project
+    ->Create  a new branch
+    ->Add features to the project
+    ->Save and commit the changes
+    ->Push the project to github
+    ->Raise the PR to main fork
+    ->If the user satisfies with the features or changes then he will merge my pull request.
+
+43]Explain Git PullRequest ?
+
+    ->Git PullRequest is a request to merge our branch into another branch usually master/main branch,Team Lead will review the code after PullRequest.
+    
+           
