@@ -2,6 +2,7 @@ package com.java.standard.edition.abstraction;
 //This is Master feature1
 //This is master feature2
 //This is master feature3
+//mixed reset demo
 public class PhysicsTeacher extends Teacher {
 
 	@Override
@@ -20,4 +21,3 @@ public class PhysicsTeacher extends Teacher {
 }
 //This is the main feature added by SDE-3
 //This is git merge demo
-//This is feature added by hemanthdev
