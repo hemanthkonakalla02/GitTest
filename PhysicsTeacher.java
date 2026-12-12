@@ -8,8 +8,8 @@ package com.java.standard.edition.abstraction;
 //git cherry-pick Demo-Two
 //CherryTest-1
 //CherryTest-2
-//Main feature added by hemanthdev
-//Second Main feature added by hemanhdevper
+//Main feature 
+//Second Main feature 
 public class PhysicsTeacher extends Teacher {
 
 	@Override
