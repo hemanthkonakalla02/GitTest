@@ -12,7 +12,7 @@ package com.java.standard.edition.abstraction;
 //Second Main feature 
 //New feature added by SDE-III
 //New Feature added by SDE-II
-//Minor bug fixes
+//bug fixes
 public class PhysicsTeacher extends Teacher {
 
 	@Override
