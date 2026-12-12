@@ -261,5 +261,30 @@
 43]Explain Git PullRequest ?
 
     ->Git PullRequest is a request to merge our branch into another branch usually master/main branch,Team Lead will review the code after PullRequest.
-    
+
            
+44]What is HEAD ? 
+
+    ->HEAD points to recent commit
+
+
+45]What is Origin ?
+
+    ->Origin is the default name given to remote repository when you clone.
+
+
+46]What is UpStream ?
+
+    ->UpStream refers to the original repository when working with fork.
+
+
+47]Rebase vs merge difference ?
+
+    ->Git rebase rewrites history
+    ->Git rebase makes linear history
+    ->Git rebase replay commits on another branch
+
+
+    ->Git merge creates a merge commmit
+    ->It preserves the commit structure.
+    
