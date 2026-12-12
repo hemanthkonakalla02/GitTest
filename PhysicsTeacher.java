@@ -6,6 +6,7 @@ package com.java.standard.edition.abstraction;
 //soft reset demo
 //git cherry-pick Demo-One
 //git cherry-pick Demo-Two
+//CherryTest-1
 public class PhysicsTeacher extends Teacher {
 
 	@Override
