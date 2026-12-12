@@ -1,6 +1,7 @@
 package com.java.standard.edition.abstraction;
 //This is Master feature1
 //This is master feature2
+//This is master feature3
 public class PhysicsTeacher extends Teacher {
 
 	@Override
