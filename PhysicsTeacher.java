@@ -3,6 +3,7 @@ package com.java.standard.edition.abstraction;
 //This is master feature2
 //This is master feature3
 //mixed reset demo
+//soft reset demo
 public class PhysicsTeacher extends Teacher {
 
 	@Override
