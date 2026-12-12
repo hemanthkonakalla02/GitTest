@@ -1,0 +1,18 @@
+package com.java.standard.edition.abstraction;
+
+public class PhysicsTeacher extends Teacher {
+
+	@Override
+	public void teach() 
+	{
+		System.out.println("PhysicsTeacher teaches Physics Subject");
+	}
+
+	@Override
+	public void doExp() 
+	{
+		System.out.println("PhysicsTeacher conducts Physics Exp");
+		
+	}
+
+}

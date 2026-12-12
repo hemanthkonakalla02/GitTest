@@ -1,0 +1,85 @@
+1]Explain indetail about Git and Github ?
+
+    ->Git is a distributed version control system used to track changes in code,maintain versions and enable colloboration among multiple developers is called as a Git
+    ->In Git thier are different states involved:-
+        1)untracked files : files not known to Git
+        2)staged area : files added to git using git add
+        3)unstaged area : files modified but not staged
+        4)commit : saves into local repository
+        5)push : upload to remote (Github)
+
+    ->Github is a cloud based hosting service that stores git repositories.
+
+
+2]What is a Git repository ?
+
+    ->Git repository is a location where all the project files and thier history are stored.
+
+3]What is a Git branch ?
+
+    ->Git branch allows the developers to work independently without effecting the main code.
+
+4]What is the difference between git pull and git fetch ?
+
+    ->git fetch will downloads only data
+    ->It is safer, will not cause any merge conflicts
+    ->It does not change the local code
+
+    ->git pull will downloads and merges the data
+    ->Can cause the merge conflicts
+    ->It updates the working directory
+
+
+5]What does git add . do ?
+
+    ->stages all modified files and new files for a commit
+
+
+6]What does git commit -m "message" do ?
+
+    ->Saves all staged changes to local repository with a message.
+
+
+7]What is a remote repository ?
+
+    ->Remote repository is a repo hosted on services like github,gitlab,bitbucket etc...
+
+
+8]How to configure the username ?
+
+    ->$ git config --global user.name "hemanthkonakalla09"
+
+
+9]How to configure the email ?
+
+    ->$ git config --global user.email "hemanthkonakalla09@gmail.com"
+
+
+10]How check configured username and email ?
+
+    ->$ git config --list
+
+
+11]How to intialize the git ?
+
+    ->$ git init
+
+
+12]How to display the current state of working directory and staging area ?
+
+    ->$ git status
+
+
+13]Adding a file to git ?
+
+    ->$ git add PhysicsTeacher.java
+
+
+14]Adding all the files to git at a time ?
+
+    ->$ git add .
+
+
+15]How to commit the files ?
+
+    ->
