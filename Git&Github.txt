@@ -174,7 +174,7 @@
 
     ->$git merge --abort 
     ->$git merge --continue
-    
+
 
 31]Explain What is git rebase ?
 
@@ -199,10 +199,15 @@
     ->git reset moves the HEAD back to the given commit
     ->The later commits are no longer on branch but still they can be recovered using git reflog for a while
     ->In git reset thier are 3 types:-
-        1]git reset commitId(mixed reset) : commits are removed but the changes are in working directory
-        2]git reset --soft commitId : commits removed but changes stay in staged
-        3]git reset --hard commitId : commits removed and changes are also removed from working directory.
 
+        1]git reset commitId(mixed reset) : commits are removed but the changes are in working directory
+            for Example: $ git reset 0a41a4f
+
+        2]git reset --soft commitId : commits removed but changes stay in staged
+             for Example: $ git reset --soft 0a41a4f
+
+        3]git reset --hard commitId : commits removed and changes are also removed from working directory.
+            for Example: $ git reset --hard 0a41a4f
 
 34]Explain What is git cherry-pick ?
 
