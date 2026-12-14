@@ -3,6 +3,7 @@ package com.java.standard.edition.abstraction;
 public class PhysicsTeacher extends Teacher {
 	//Added new feature by hemanth SDE-III 
 	//Added new feature by Master
+	//Added new feature by Master2
 	@Override
 	public void teach() 
 	{
