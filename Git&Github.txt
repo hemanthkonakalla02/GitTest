@@ -252,3 +252,29 @@
     ->Saves the file
     ->Add the file to git
     ->Commit the changes
+
+    ->$git merge --abort : To cancel the merge
+
+
+41]Explain git ignore ?
+
+    ->It specifies the files/folders that git should ignore
+
+
+
+42]Explain git fork ?
+
+    ->forking creates the copy of another user repo into our github account
+
+    ->After forking the project
+    ->I will clone the project
+    ->Create a new branch
+    ->Add new features to that branch
+    ->Commit and push the project to github
+    ->Raise the pull request,it will directly goes to upstream(original repository)
+    ->If the user satisfies with the changes or features which i have added the he will merge my pull request
+
+
+43]Explain Git PullRequest ?
+
+    ->Git PullRequest is a request to merge our branch into another branch usually master/main branch,TeamLead will review the code after the PullRequest
