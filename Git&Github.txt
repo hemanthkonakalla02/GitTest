@@ -172,6 +172,9 @@
 
     ->$git merge hemanthdev
 
+    ->$git merge --abort 
+    ->$git merge --continue
+    
 
 31]Explain What is git rebase ?
 
