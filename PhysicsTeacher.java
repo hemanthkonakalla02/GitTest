@@ -1,5 +1,5 @@
 package com.java.standard.edition.abstraction;
-
+//Added new feature by hemanthdevbranch
 public class PhysicsTeacher extends Teacher {
 	//Added new feature by hemanth SDE-III 
 	//Added new feature by Master
@@ -24,5 +24,7 @@ public class PhysicsTeacher extends Teacher {
 //Added new feature by SDE-III sushanth
 //Added new feature by TL
 //Added new feature by manager
+//Added new feature by manager
 //Added new feature by chinni
 //Added new feature at line no 27 by hemanthkumarkonakalla
+//Main Feature was added by hemanthkonakalla 
