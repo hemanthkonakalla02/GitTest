@@ -1,0 +1,217 @@
+1]Explain indetail about Git and Github ?
+
+    ->Git is a distributed version control system used to track changes in code,maintain versions and enable collaboration among multiple developers is called as a git
+    ->In git thier are different states involved:-
+        1)untracked files : files not known to git
+        2)staged area : files added to git using git add 
+        3)unstaged area : files modified but not staged
+        4)commit : saves into local repository
+        5)push  : upload to remote (Github)
+
+    ->Github is a cloud based hosting service that stores git repositories
+
+
+2]Explain What is git repository ?
+
+    ->Git repository is a location where all the project files and thier history are stored.
+
+
+
+3]Explain What is a git branch ?
+
+    ->Git branch allows the developers to work independently without effecting the main code
+
+
+4]Difference between git fetch and git pull ?
+
+    ->git fetch will downloads only data
+    ->It is safer and will not cause any merge conflicts
+    ->It does not change the local code
+
+
+    ->git pull will downloads and merges the data
+    ->It can cause the merge conflicts
+    ->It updates the working directory
+
+
+
+5]What does git add do ?
+
+    ->git add stages all modified files and new files for a commit
+
+
+6]What does git commit -m "" do ?
+
+    ->Git commit saves all staged changes to local repository with a message
+
+7]What is a remote repository ?
+
+    ->Remote repository is a repo hosted on services like github,gitlab,bitbucket etc..
+
+
+8]How to configure the username ?
+
+    ->$git config --global user.name "userName"
+
+
+9]How to configure the email ?
+
+    ->$git config --global user.email "emailId"
+
+
+10]How to check configured username and email ?
+
+    ->$git config --list
+
+
+11]How to intialize the git ?
+
+    ->$git init
+
+
+12]How to display the current state of working directory and staging area ?
+
+    ->$git status
+
+
+13]Adding a file to git ?
+
+    ->$git add fileName
+
+
+
+14]Adding all the files to git at a time ?
+
+    ->$git add .
+
+
+15]How to commit the files ?
+
+    ->$git commit -m "message"
+
+
+
+16]How to add the remote origin ?
+
+    ->$git remote add origin repositoryURL
+
+
+17]How to view remote URL ?
+
+    ->$git remote -v
+
+
+18]Push the files to github ?
+
+    ->$git push -u origin branchName
+
+
+19]Git cloning ?
+
+    ->$git clone URL
+
+
+20]How to get the changes from github to local ?
+
+    ->$git pull
+
+
+21]How to create a new branch ?
+
+    ->#git branch branchName
+
+
+22]How to view all the branches ?
+
+    ->$git branch -a
+
+
+23]How to switch between branches ?
+
+    ->$git switch branchName or git checkout branchName
+
+
+24]How to create a new branch and checkout at the same time ?
+
+    ->$git checkout -b branchName
+
+
+25]How to Push the created branch to github ?
+
+    ->$git push origin branchName
+
+
+26]What is git stash ?
+
+    ->git stash temporarily saves the uncommited changes and clears the working directory
+    ->git stash -u to include untracked files
+
+
+27]How to get back the stashed changes ?
+
+    ->$git stash pop
+
+
+28]How to view the list of stashed files ?
+
+    ->$git stash list
+
+
+29]What is git fetch ?
+
+    ->$git fetch --all
+    ->git fetch downloads the latest commits and branches from remote repository to local machine.
+
+
+
+30]Explain What is git merge ?
+
+    ->git merge creates a merge commit
+    ->It preserves the commit structure
+    ->If the target branch has no new commits then git does a fast forward and creates no merge commit.
+
+    ->$git merge hemanthdev
+
+
+31]Explain What is git rebase ?
+
+    ->git rebase replay commits on another branch
+    ->Git rebase rewrites the history
+    ->Git rebase makes the linear history
+    ->We usually perform git rebase in child branches
+
+
+    ->$git rebase master
+
+
+32]Explain What is git revert ?
+
+    ->git revert is used to undo the changes made at specific commit by preserving the commit history
+    ->It creates a new commit that undoes the old one so it is safe for shared branches
+
+    ->$git revert commitId
+
+33]Explain What is git reset ?
+
+    ->git reset moves the HEAD back to the given commit
+    ->The later commits are no longer on branch but still they can be recovered using git reflog for a while
+    ->In git reset thier are 3 types:-
+        1]git reset commitId(mixed reset) : commits are removed but the changes are in working directory
+        2]git reset --soft commitId : commits removed but changes stay in staged
+        3]git reset --hard commitId : commits removed and changes are also removed from working directory.
+
+
+34]Explain What is git cherry-pick ?
+
+    ->git cherry-pick is used to select and apply specific commits from one branch to another branch
+        ->git cherry-pick commitId -n (File will be in staged area)
+        ->git cherry-pick commitId -e (To change the git commit message)
+
+        ->$git cherry-pick commitId
+    
+35]Deleting the local branch ?
+
+    ->git branch -D branchName (force deletion)
+
+    ->git branch -d branchName (safe deletion)
+
