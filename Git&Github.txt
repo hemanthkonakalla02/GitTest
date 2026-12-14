@@ -212,14 +212,43 @@
 34]Explain What is git cherry-pick ?
 
     ->git cherry-pick is used to select and apply specific commits from one branch to another branch
-        ->git cherry-pick commitId -n (File will be in staged area)
-        ->git cherry-pick commitId -e (To change the git commit message)
+        ->$git cherry-pick commitId -n (File will be in staged area)
+        ->$git cherry-pick commitId -e (To change the git commit message)
 
         ->$git cherry-pick commitId
     
 35]Deleting the local branch ?
 
-    ->git branch -D branchName (force deletion)
+    ->$git branch -D branchName (force deletion)
 
-    ->git branch -d branchName (safe deletion)
+    ->$git branch -d branchName (safe deletion)
 
+
+36]Deleting the branch in github ?
+
+    ->$git push origin --delete branchName
+
+
+37]How to view the git commit history for one specific branch or all the branches ?
+
+    ->$git log --oneline
+    ->$git log --oneline --all
+
+38]history of all actions even deleted ?
+
+    ->$git reflog
+
+39]What are Merge Conflicts ?
+
+    ->When 2 branches modifies same lines of code ,git cannot auto-merge and ask the developer to resolve manually
+
+
+40]Steps to solve the merge conflicts ?
+
+    ->Once the merge conflict has occured
+    ->I will open the file
+    ->Decide the final correct version
+    ->Remove the conflict markers
+    ->Saves the file
+    ->Add the file to git
+    ->Commit the changes
