@@ -4,6 +4,7 @@ public class PhysicsTeacher extends Teacher {
 	//Added new feature by hemanth SDE-III 
 	//Added new feature by Master
 	//Added new feature by Master2
+	//Added new feature by Master3
 	@Override
 	public void teach() 
 	{
